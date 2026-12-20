@@ -1,0 +1,25 @@
+{
+  "name": "p2p-quiz",
+  "version": "1.0.0",
+  "scripts": {
+    "host": "node quiz.js host",
+    "join": "node quiz.js join"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Peer-to-peer quiz game for your local network, built on Hyperswarm",
+  "type": "module",
+  "dependencies": {
+    "b4a": "^1.9.1",
+    "hypercore-crypto": "^3.7.0",
+    "hyperdht": "^6.37.0",
+    "hyperswarm": "^4.17.2"
+  },
+  "bin": {
+    "p2p-quiz": "quiz.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
